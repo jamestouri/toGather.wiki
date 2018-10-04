@@ -35,7 +35,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `body` | text    | not null
-`group_id`   | integer    | not null, index
+`user_id`   | integer    | not null, index
 `event_id`   | integer    | not null, index
 
 ## `join_groups`
