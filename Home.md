@@ -1,1 +1,1 @@
-Home Page
+[Schema](schema)
