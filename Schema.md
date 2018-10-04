@@ -26,7 +26,6 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `title  `      | string    | not null
 `location` | integer    | not null
-`last_name`   | string    | not null
 `body` | text    | not null
 `date`   | date    | not null
 `group_id`   | integer    | not null, index
