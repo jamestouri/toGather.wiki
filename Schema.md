@@ -16,7 +16,6 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `title  `      | string    | not null
 `location` | integer    | not null
-`last_name`   | string    | not null
 `body` | text    | not null
 `category`   | string    | not null, indexed, unique
 
