@@ -29,7 +29,7 @@ column name     | data type | details
 `title  `      | string    | not null
 `location` | integer    | not null
 `body` | text    | not null
-`date`   | date    | not null
+`date-time`   | date-time    | not null
 `group_id`   | integer    | not null, index
 `user_id`   | integer    | not null, index
 
