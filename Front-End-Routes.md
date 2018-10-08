@@ -23,7 +23,7 @@ Main Component:
      - `EventsIndex`
 
 - `/users/:userId`
-   - `ProfileComponent
+   - `ProfileComponent`
 
 - `/events`
    - `EventsIndex`
