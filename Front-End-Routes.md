@@ -18,7 +18,7 @@ Main Component:
      - `GroupIndexItem`
 - `/create`
    - `GroupForm`
-- `/groups/groupId
+- `/groups/groupId`
    - `GroupShow`
      - `EventsIndex`
 
