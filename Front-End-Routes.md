@@ -20,6 +20,7 @@ Main Component:
    - `GroupForm`
 - `/groups/groupId
    - `GroupShow`
+     - `EventsIndex`
 
 - `/users/:userId`
    - `ProfileComponent
