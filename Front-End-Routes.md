@@ -1,8 +1,8 @@
-- Root 
-   - App
-     - Navbar
+- `/Root` 
+   - `/App`
+     - `/Navbar`
      - (main component)
-     - Footer
+     - `/Footer`
 
 Main Component:
 - `/`
@@ -18,7 +18,7 @@ Main Component:
      - `GroupIndexItem`
 - `/create`
    - `GroupForm`
-- `/groups/groupId`
+- `/groups/:groupId`
    - `GroupShow`
      - `EventsIndex`
 
@@ -32,5 +32,4 @@ Main Component:
 - `/events/new`
    - EventForm`
 
-- `/comments/new`
-   - `CommentForm`
+
