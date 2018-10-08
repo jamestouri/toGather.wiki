@@ -10,6 +10,7 @@
 ## 3. Build Groups and Events (10/13/2018, 2 days)
 - Users logged in can create groups and join groups
 - Users can create and rsvp events 
+- Groups and Events are able to be created, shown, updated, and delete
 
 ## 4. Feed for Groups and Events (10/15/2018, 2 days)
 - Users will be able to search for groups in their area 
