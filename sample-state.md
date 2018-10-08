@@ -17,7 +17,8 @@
         title: 'ruby miners',
         location: 94133,
         about: 'we mine for rubies',
-        category: 'outdoors'
+        category: 'outdoors',
+        image: url(image),
       }
     },
     events: {
@@ -27,36 +28,37 @@
         location: 123456,
         body: 'annual father daughter competition, winner gets a gift certificate to Flinnagan\'s',
         date: 12192009,
-        group_id: 2,
-        user_id: 1
+        groupId: 2,
+        userId: 1,
+        image: url(image)
       }
     }
     comments: {
       1: {
         id: 1,
         body: 'hi',
-        user_id: 2,
-        event_id: 1
+        userId: 2,
+        eventId: 1
       },
       2: {
         id: 2,
         body: 'bye',
-        user_id: 1,
-        event_id: 1
+        userId: 1,
+        eventId: 1
       }
     }
-    join_groups: {
+    joinGroups: {
       1: {
         id: 1,
-        group_id: 1,
-        user_id: 1
+        groupId: 1,
+        userId: 1
       }
     },
     rsvps: {
       1: {
         id: 1,
-        event_id: 5,
-        user_id: 2
+        eventId: 5,
+        userId: 2
       }
     }
   }
