@@ -5,9 +5,9 @@
       12: {
         id: 12,
         email: 'james@james.com',
-        first_name: 'james',
-        last_name: 'touri',
-        joined_groups: [2, 4, 6],
+        firstName: 'james',
+        lastName: 'touri',
+        joinedGroups: [2, 4, 6],
         events:[2]
       }
     },
