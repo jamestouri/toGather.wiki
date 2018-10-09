@@ -1,3 +1,7 @@
+# HTML
+- `GET / StaticPagesController#root`
+
+# API Endpoints
 ## users 
 - `GET /api/users`
 returns the user information of groups associated with as well as comments and calendar 
