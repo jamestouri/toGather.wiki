@@ -27,13 +27,13 @@ edit a group
 remove a group
 
 ## events 
-- `GET /api/groups/:group_id/event` 
+- `GET /api/groups/:group_id/events` 
 returns show page of event
-- `POST /api/groups/:group_id/event` 
+- `POST /api/groups/events` 
 creates an event
-- `PATCH /api/groups/:group_id/event`
+- `PATCH /api/groups/events`
 edit an event
-- `DELETE /api/groups/:group_id/event` 
+- `DELETE /api/groups/events` 
 remove an event
 
 ## comments 
@@ -43,13 +43,13 @@ creates a comment
 deletes a comment 
  
 ## join_groups 
-- `POST /api/groups/:group_id/join_groups` 
+- `POST /api/join_groups` 
 joins a group 
-- `DELETE /api/groups/:group_id/join_groups`
+- `DELETE /api/join_groups`
 leaves a group
 
 ## rsvps 
-- `POST /event/:event_id/rsvps` 
+- `POST /api/rsvps` 
 rsvps an event
-- `DELETE /event/:event_id/rsvps`
+- `DELETE /api/rsvps`
 cancels an rsvp 
