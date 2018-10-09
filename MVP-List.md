@@ -1,5 +1,7 @@
 # MVP Features 
 
+Gather together, a Meetup clone is a website where users can find events and based on common interests with others
+
 ## 1. Hosting on Heroku (10/9/2018)
 
 ## 2. New account creation, login, and guest/demo login (10/11/2018, 2 days)
