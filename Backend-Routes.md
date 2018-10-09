@@ -35,7 +35,7 @@ return show page of event
 creates an event
 - `PATCH /api/events`
 edit an event
-- `DELETE /api/events` 
+- `DELETE /api/events/:id` 
 remove an event
 
 ## comments 
@@ -47,11 +47,11 @@ deletes a comment
 ## join_groups 
 - `POST /api/join_groups` 
 joins a group 
-- `DELETE /api/join_groups`
+- `DELETE /api/join_groups/:id`
 leaves a group
 
 ## rsvps 
 - `POST /api/rsvps` 
 rsvps an event
-- `DELETE /api/rsvps`
+- `DELETE /api/rsvps/:id`
 cancels an rsvp 
