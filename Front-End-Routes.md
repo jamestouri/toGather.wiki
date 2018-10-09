@@ -30,6 +30,6 @@ Main Component:
 - `/events/:eventId`
    - `EventShow`
 - `/events/new`
-   - EventForm`
+   - `EventForm`
 
 
