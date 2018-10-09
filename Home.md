@@ -1,6 +1,8 @@
-Welcome to where the Wiki Pages are Gathered Together 
+Welcome to the Gather Together Wiki
 
-- [Live Site](https://www.github.com)
+# Gather Together Design Documents 
+
+[Live Site](https://www.github.com)
 
 - [MVP Features](MVP-List)
 
