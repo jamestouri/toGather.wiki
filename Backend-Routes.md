@@ -28,12 +28,14 @@ remove a group
 
 ## events 
 - `GET /api/groups/:group_id/events` 
-returns show page of event
-- `POST /api/groups/events` 
+returns index page of event
+- `GET /api/events/:event_id`
+return show page of event
+- `POST /api/events` 
 creates an event
-- `PATCH /api/groups/events`
+- `PATCH /api/events`
 edit an event
-- `DELETE /api/groups/events` 
+- `DELETE /api/events` 
 remove an event
 
 ## comments 
