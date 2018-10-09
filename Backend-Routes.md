@@ -37,9 +37,9 @@ edit an event
 remove an event
 
 ## comments 
-- `POST /event/:event_id/comments` 
+- `POST /comments` 
 creates a comment
-- `DELETE /event/:event_id/comments/:id`
+- `DELETE /comments/:id`
 deletes a comment 
  
 ## join_groups 
