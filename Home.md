@@ -12,4 +12,4 @@ Welcome to the Gather Together Wiki
 
 - [Front End Routes](Front-End-Routes)
 
-- [API Endpoints](API-Endpoints)
+- [API Endpoints](Backend-Routes)
