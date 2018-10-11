@@ -18,7 +18,7 @@ column name     | data type | details
 `location` | integer    | not null
 `about` | text    | not null
 `user_id` | integer | not null
-`category`   | string    | not null, indexed, unique
+`category`   | string    | not null, indexed
 
 - `user_id` references users 
 
