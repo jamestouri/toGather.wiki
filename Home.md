@@ -2,7 +2,7 @@ Welcome to the Gather Together Wiki
 
 # Gather Together Design Documents 
 
-[Live Site](https://www.github.com)
+[Live Site](https://togathering.herokuapp.com/#/)
 
 - [MVP Features](MVP-List)
 
