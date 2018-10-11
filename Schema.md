@@ -15,7 +15,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `title  `      | string    | not null
-`location` | integer    | not null
+`location` | string    | not null
 `about` | text    | not null
 `user_id` | integer | not null
 `category`   | string    | not null, indexed
@@ -27,7 +27,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `title  `      | string    | not null
-`location` | integer    | not null
+`location` | string    | not null
 `body` | text    | not null
 `date-time`   | date-time    | not null
 `group_id`   | integer    | not null, index
